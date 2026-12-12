@@ -1,0 +1,104 @@
+\documentclass[11pt,a4paper]{amsart}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\sloppy
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\title[Formal Lean 4 Upper Bounds for Nonbinary Qudit Stabilizer Codes]{Formal Lean 4 Upper Bounds for Nonbinary Qudit Quantum Stabilizer Codes ($q \in \{3, 5, 7\}$, $n \le 100$) via Quantum Shadow and MDS Parity Obstructions}
+
+\author{Romain Kocupyr}
+\date{December 12, 2026}
+
+\begin{document}
+
+\begin{abstract}
+We present a self-contained Lean~4 formalization (Lean~\texttt{v4.36.0}, Mathlib~\texttt{fc4f59e577feb1a4956671bc04ac18aaaf8cd842}) of the nonbinary quantum MacWilliams identity, Rains's nonbinary quantum shadow positivity for arbitrary finite fields $\mathbb{F}_q$ and unitary additive characters, automatic purity and fiber-parity obstructions for odd-characteristic quantum MDS stabilizer codes, and 81 explicit non-existence theorems (74 positive-rate stabilizer exclusions covering degenerate codes and 7 zero-rate self-dual exclusions). Relative to Markus Grassl's nonbinary QECC tables (\texttt{codetables.de/QECC/}, snapshot December 12, 2026, $n \le 100$), these formally certified bounds tighten 81 open upper bounds (1 over $q = 3$, 34 over $q = 5$, 46 over $q = 7$) and completely close six open intervals against the displayed lower bounds: $[[11,5]]_3 = 3$, $[[27,21]]_5 = 3$, $[[28,20]]_5 = 4$, $[[29,19]]_5 = 5$, $[[51,45]]_7 = 3$, and $[[52,44]]_7 = 4$ (with only the upper-bound exclusions proved in Lean). All 90 comparator declarations in \texttt{Solution.lean} verify with zero \texttt{sorry} and strictly standard axioms \texttt{\{propext, Classical.choice, Quot.sound\}}, outside the 90 deliberate challenge placeholders in \texttt{Challenge.lean}.
+\end{abstract}
+
+\maketitle
+
+\section{Nonbinary Stabilizer Model and Formalized Identities}
+
+Let $F$ be a finite field of order $q = |F|$ (quantified over \texttt{F : Type}, i.e.\ \texttt{Type 0}, which covers every finite field of order $q$ up to isomorphism), equipped with a nontrivial unitary additive character $\chi \colon F \to \mathbb{C}$ satisfying $\overline{\chi(z)} = \chi(-z)$ (such as $z \mapsto e^{2\pi i \operatorname{Tr}(z)/p}$). On $W_n(F) := (F \times F)^n$, define the symplectic pairing $\langle a, b \rangle := \sum_{i=1}^n (a_{i,1} b_{i,2} - a_{i,2} b_{i,1})$ and Pauli Hamming weight $\mathrm{wt}(a) := |\{i \mid a_i \ne (0,0)\}|$.
+
+\begin{definition}[Nonbinary stabilizer code; \texttt{Qudit.IsQuditStabilizerCode}, \texttt{Qudit.TableCode}]
+An additive subgroup $S \subseteq W_n(F)$ defines a stabilizer code $[[n, k, d]]_q$ if $k \le n$, $|S| = q^{n-k}$, $S \subseteq S^\perp := \{e \in W_n(F) \mid \forall a \in S,\ \chi(\langle a, e \rangle) = 1\}$, and every $e \in S^\perp$ with $\mathrm{wt}(e) < d$ lies in $S$. No purity assumption is imposed, so degenerate codes are fully covered. For $k = 0$ (where $S = S^\perp$), \texttt{TableCode q n 0 d} additionally requires $\mathrm{wt}(e) \ge d$ for all $e \in S \setminus \{0\}$, matching the self-dual minimum-weight convention of \texttt{codetables.de}.
+\end{definition}
+
+Let $W_S(x, y) := \sum_{e \in S} x^{n - \mathrm{wt}(e)} y^{\mathrm{wt}(e)}$ be the weight enumerator of $S$, and for any sign vector $\sigma \colon \mathrm{Fin}\,n \to \{-1, +1\}$ define the nonbinary quantum shadow functional
+\[
+  \mathrm{shadow}(S, \sigma) \;:=\; \sum_{a \in S} \prod_{i=1}^n \bigl(q \cdot \mathbf{1}_{a_i = 0} + \sigma_i\bigr).
+\]
+
+\begin{theorem}[Nonbinary MacWilliams and Rains shadow positivity; \texttt{Qudit.macWilliams}, \texttt{Qudit.rains}]\label{thm:nonbinary}
+For every finite field $F$ of order $q$, nontrivial unitary character $\chi$, and additive subgroup $S \subseteq W_n(F)$:
+\begin{enumerate}
+  \item $|S|\, W_{S^\perp}(x, y) = W_S\bigl(x + (q^2 - 1)y,\; x - y\bigr)$ for all $x, y \in \mathbb{C}$.
+  \item If $S \subseteq S^\perp$, then $\mathrm{shadow}(S, \sigma) \ge 0$ for every $\sigma \colon \mathrm{Fin}\,n \to \{-1, +1\}$.
+\end{enumerate}
+\end{theorem}
+
+\section{Quantum MDS Purity, Bush Parity, and Negative Shadow Obstructions}
+
+When $n = 2t + k$ and $d = t + 1$ (the quantum Singleton boundary), we prove that any positive-rate $[[n, k, t+1]]_q$ stabilizer code is automatically pure (hence satisfies \texttt{TableCode q n k (t+1)} as well), and that the zero-coordinate fibers determine the full weight distribution $A_j$ uniquely by inclusion--exclusion.
+
+\begin{theorem}[MDS obstructions; \texttt{Qudit.parityBound}, \texttt{Qudit.oddMDS}, \texttt{Qudit.shadowBound}, \texttt{Qudit.shadowPositiveRate}]\label{thm:obstructions}
+Let $n = 2t + k$.
+\begin{enumerate}
+  \item \textbf{Bush parity obstruction}: if $t \ge 3$, $n + 1 = q^2 + t$, and $q^2$ is odd, then $\neg\texttt{TableCode q n k (t+1)}$ (and $\neg\texttt{IsQuditStabilizerCode q n k (t+1)}$ whenever $k > 0$).
+  \item \textbf{Negative shadow obstruction}: let $\mathrm{partialShadow}(q, n, t, n+1) = \sum_{j=0}^n \binom{n}{j} q^j (-1)^{n-j} (q^2)^{\max(0, t-j)}$ denote the exact MDS shadow coefficient at $\sigma \equiv -1$. If $\mathrm{partialShadow}(q, n, t, n+1) < 0$, then $\neg\texttt{TableCode q n k (t+1)}$ (and $\neg\texttt{IsQuditStabilizerCode q n k (t+1)}$ whenever $k > 0$).
+\end{enumerate}
+\end{theorem}
+
+\section{Certified Tightening of 81 Cells and Closure of 6 Intervals}
+
+Across the 16,716 open cells ($n \le 100$) of Markus Grassl's nonbinary QECC tables for $q \in \{3, 4, 5, 7\}$ \cite{Grassl} (snapshot December 12, 2026), Theorem~\ref{thm:obstructions} certifies 81 strict upper-bound exclusions (69 via parity, 15 via negative shadow, with 3 overlaps; 74 at $k > 0$ and 7 at $k = 0$), closing six open intervals relative to the displayed lower bounds (Table~\ref{tab:closed}). All 81 cells are individually proved as comparator theorems \texttt{Qudit.cell\_q\_n\_k} in Lean~4. No lower-bound code existence claims or exhaustive bibliographic priority claims are made.
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\begin{tabular}{@{}rrrrrl@{}}
+\toprule
+$q$ & $n$ & $k$ & \texttt{codetables.de} (2026-12-12) & Exact $d$ & Obstruction certified in Lean \\
+\midrule
+3 & 11 & 5 & 3--4 & \textbf{3} & Parity ($n+1 = 3^2 + 3$, \texttt{Qudit.cell\_3\_11\_5}) \\
+5 & 27 & 21 & 3--4 & \textbf{3} & Parity ($n+1 = 5^2 + 3$, \texttt{Qudit.cell\_5\_27\_21}) \\
+5 & 28 & 20 & 4--5 & \textbf{4} & Parity ($n+1 = 5^2 + 4$, \texttt{Qudit.cell\_5\_28\_20}) \\
+5 & 29 & 19 & 5--6 & \textbf{5} & Parity ($n+1 = 5^2 + 5$, \texttt{Qudit.cell\_5\_29\_19}) \\
+7 & 51 & 45 & 3--4 & \textbf{3} & Parity ($n+1 = 7^2 + 3$, \texttt{Qudit.cell\_7\_51\_45}) \\
+7 & 52 & 44 & 4--5 & \textbf{4} & Parity ($n+1 = 7^2 + 4$, \texttt{Qudit.cell\_7\_52\_44}) \\
+\bottomrule
+\end{tabular}
+\caption{The six open nonbinary QECC intervals completely closed by our Lean~4 upper-bound exclusions combined with the lower bounds displayed in \texttt{codetables.de/QECC/} (snapshot 2026-12-12). Full list of 81 cells in \texttt{deliverable/qudit\_qec\_updates\_v1.csv}.}
+\label{tab:closed}
+\end{table}
+
+\section{Formal Verification in Lean 4}
+
+The repository pins Lean~\texttt{v4.36.0} and Mathlib~\texttt{fc4f59e577feb1a4956671bc04ac18aaaf8cd842} using the full \texttt{module} system (\texttt{Challenge.lean} has 253 lines / 9.3~KiB with 90 deliberate \texttt{sorry} placeholders). Verification is reproduced via \texttt{lake exe cache get}, \texttt{lake build}, \texttt{lake comparator --config comparator.json}, and \texttt{python3 -B deliverable/check\_certificates\_v1.py} (checking all 81 parity/shadow certificates and rejecting 810/810 mutations). All 90 declarations in \texttt{Solution.lean} contain zero \texttt{sorry} and depend strictly on \texttt{\{propext, Classical.choice, Quot.sound\}}.
+
+\begin{thebibliography}{3}
+\bibitem{RainsNonbinary}
+E.~M.~Rains, \emph{Nonbinary quantum codes}, IEEE Trans.\ Inform.\ Theory \textbf{45} (1999), 1827--1832, arXiv:quant-ph/9703048.
+
+\bibitem{HuberGrassl}
+F.~Huber and M.~Grassl, \emph{Quantum codes of maximal distance and highly entangled subspaces}, Quantum \textbf{4} (2020), 284, arXiv:1907.07733 (and Rains shadow bounds arXiv:1708.06298).
+
+\bibitem{Grassl}
+M.~Grassl, \emph{Bounds on the minimum distance of linear codes and quantum codes (QECC)}, online database at \url{https://www.codetables.de/QECC/} (consulted December 12, 2026).
+\end{thebibliography}
+
+\end{document}

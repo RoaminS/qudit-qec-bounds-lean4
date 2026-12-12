@@ -1,0 +1,2256 @@
+{
+  "date": "2026-12-12",
+  "kind": "Bush integer rounding or Rains after MDS elimination",
+  "certificates": [
+    {
+      "cell": [
+        3,
+        11,
+        5,
+        4
+      ],
+      "strength": 3,
+      "alphabet": 9,
+      "incidences": [
+        10,
+        8,
+        80
+      ],
+      "cuts": [
+        [
+          1,
+          4
+        ],
+        [
+          -1,
+          -5
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        27,
+        1,
+        14
+      ],
+      "strength": 13,
+      "alphabet": 25,
+      "multipliers": [
+        1
+      ],
+      "margin": 2231445312500000,
+      "shadow_index": 0
+    },
+    {
+      "cell": [
+        5,
+        27,
+        21,
+        4
+      ],
+      "strength": 3,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        28,
+        0,
+        15
+      ],
+      "strength": 14,
+      "alphabet": 25,
+      "multipliers": [
+        1
+      ],
+      "margin": 22314453125000000,
+      "shadow_index": 0
+    },
+    {
+      "cell": [
+        5,
+        28,
+        20,
+        5
+      ],
+      "strength": 4,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        29,
+        19,
+        6
+      ],
+      "strength": 5,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        30,
+        18,
+        7
+      ],
+      "strength": 6,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        31,
+        1,
+        16
+      ],
+      "strength": 15,
+      "alphabet": 25,
+      "multipliers": [
+        1
+      ],
+      "margin": 2530068359375000000,
+      "shadow_index": 0
+    },
+    {
+      "cell": [
+        5,
+        31,
+        17,
+        8
+      ],
+      "strength": 7,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        32,
+        0,
+        17
+      ],
+      "strength": 16,
+      "alphabet": 25,
+      "multipliers": [
+        1
+      ],
+      "margin": 25300683593750000000,
+      "shadow_index": 0
+    },
+    {
+      "cell": [
+        5,
+        32,
+        16,
+        9
+      ],
+      "strength": 8,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        33,
+        15,
+        10
+      ],
+      "strength": 9,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        34,
+        14,
+        11
+      ],
+      "strength": 10,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        35,
+        1,
+        18
+      ],
+      "strength": 17,
+      "alphabet": 25,
+      "multipliers": [
+        1
+      ],
+      "margin": 1398702697753906250000,
+      "shadow_index": 0
+    },
+    {
+      "cell": [
+        5,
+        35,
+        13,
+        12
+      ],
+      "strength": 11,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        36,
+        0,
+        19
+      ],
+      "strength": 18,
+      "alphabet": 25,
+      "multipliers": [
+        1
+      ],
+      "margin": 13987026977539062500000,
+      "shadow_index": 0
+    },
+    {
+      "cell": [
+        5,
+        36,
+        12,
+        13
+      ],
+      "strength": 12,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        37,
+        11,
+        14
+      ],
+      "strength": 13,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        38,
+        2,
+        19
+      ],
+      "strength": 18,
+      "alphabet": 25,
+      "multipliers": [
+        1
+      ],
+      "margin": 7923824462890625000000,
+      "shadow_index": 0
+    },
+    {
+      "cell": [
+        5,
+        38,
+        10,
+        15
+      ],
+      "strength": 14,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        39,
+        1,
+        20
+      ],
+      "strength": 19,
+      "alphabet": 25,
+      "multipliers": [
+        1
+      ],
+      "margin": 646680142211914062500000,
+      "shadow_index": 0
+    },
+    {
+      "cell": [
+        5,
+        39,
+        9,
+        16
+      ],
+      "strength": 15,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        40,
+        0,
+        21
+      ],
+      "strength": 20,
+      "alphabet": 25,
+      "multipliers": [
+        1
+      ],
+      "margin": 6466801422119140625000000,
+      "shadow_index": 0
+    },
+    {
+      "cell": [
+        5,
+        40,
+        8,
+        17
+      ],
+      "strength": 16,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        41,
+        7,
+        18
+      ],
+      "strength": 17,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        42,
+        2,
+        21
+      ],
+      "strength": 20,
+      "alphabet": 25,
+      "multipliers": [
+        1
+      ],
+      "margin": 12938292053222656250000000,
+      "shadow_index": 0
+    },
+    {
+      "cell": [
+        5,
+        42,
+        6,
+        19
+      ],
+      "strength": 18,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        43,
+        1,
+        22
+      ],
+      "strength": 21,
+      "alphabet": 25,
+      "multipliers": [
+        1
+      ],
+      "margin": 276728303451538085937500000,
+      "shadow_index": 0
+    },
+    {
+      "cell": [
+        5,
+        43,
+        5,
+        20
+      ],
+      "strength": 19,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        44,
+        0,
+        23
+      ],
+      "strength": 22,
+      "alphabet": 25,
+      "multipliers": [
+        1
+      ],
+      "margin": 2767283034515380859375000000,
+      "shadow_index": 0
+    },
+    {
+      "cell": [
+        5,
+        44,
+        4,
+        21
+      ],
+      "strength": 20,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        45,
+        3,
+        22
+      ],
+      "strength": 21,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        46,
+        2,
+        23
+      ],
+      "strength": 22,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        47,
+        1,
+        24
+      ],
+      "strength": 23,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        5,
+        48,
+        0,
+        25
+      ],
+      "strength": 24,
+      "alphabet": 25,
+      "incidences": [
+        26,
+        24,
+        624
+      ],
+      "cuts": [
+        [
+          1,
+          12
+        ],
+        [
+          -1,
+          -13
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        51,
+        45,
+        4
+      ],
+      "strength": 3,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        52,
+        44,
+        5
+      ],
+      "strength": 4,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        53,
+        43,
+        6
+      ],
+      "strength": 5,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        54,
+        42,
+        7
+      ],
+      "strength": 6,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        55,
+        41,
+        8
+      ],
+      "strength": 7,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        56,
+        40,
+        9
+      ],
+      "strength": 8,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        57,
+        39,
+        10
+      ],
+      "strength": 9,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        58,
+        38,
+        11
+      ],
+      "strength": 10,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        59,
+        37,
+        12
+      ],
+      "strength": 11,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        60,
+        36,
+        13
+      ],
+      "strength": 12,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        61,
+        35,
+        14
+      ],
+      "strength": 13,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        62,
+        34,
+        15
+      ],
+      "strength": 14,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        63,
+        33,
+        16
+      ],
+      "strength": 15,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        64,
+        32,
+        17
+      ],
+      "strength": 16,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        65,
+        31,
+        18
+      ],
+      "strength": 17,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        66,
+        30,
+        19
+      ],
+      "strength": 18,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        67,
+        29,
+        20
+      ],
+      "strength": 19,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        68,
+        28,
+        21
+      ],
+      "strength": 20,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        69,
+        27,
+        22
+      ],
+      "strength": 21,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        70,
+        26,
+        23
+      ],
+      "strength": 22,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        71,
+        25,
+        24
+      ],
+      "strength": 23,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        72,
+        24,
+        25
+      ],
+      "strength": 24,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        73,
+        23,
+        26
+      ],
+      "strength": 25,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        74,
+        22,
+        27
+      ],
+      "strength": 26,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        75,
+        21,
+        28
+      ],
+      "strength": 27,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        76,
+        20,
+        29
+      ],
+      "strength": 28,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        77,
+        19,
+        30
+      ],
+      "strength": 29,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        78,
+        18,
+        31
+      ],
+      "strength": 30,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        79,
+        17,
+        32
+      ],
+      "strength": 31,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        80,
+        16,
+        33
+      ],
+      "strength": 32,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        81,
+        15,
+        34
+      ],
+      "strength": 33,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        82,
+        14,
+        35
+      ],
+      "strength": 34,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        83,
+        13,
+        36
+      ],
+      "strength": 35,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        84,
+        12,
+        37
+      ],
+      "strength": 36,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        85,
+        11,
+        38
+      ],
+      "strength": 37,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        86,
+        10,
+        39
+      ],
+      "strength": 38,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        87,
+        9,
+        40
+      ],
+      "strength": 39,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        88,
+        8,
+        41
+      ],
+      "strength": 40,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        89,
+        7,
+        42
+      ],
+      "strength": 41,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        90,
+        6,
+        43
+      ],
+      "strength": 42,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        91,
+        5,
+        44
+      ],
+      "strength": 43,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        92,
+        4,
+        45
+      ],
+      "strength": 44,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        93,
+        3,
+        46
+      ],
+      "strength": 45,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        94,
+        2,
+        47
+      ],
+      "strength": 46,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        95,
+        1,
+        48
+      ],
+      "strength": 47,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    },
+    {
+      "cell": [
+        7,
+        96,
+        0,
+        49
+      ],
+      "strength": 48,
+      "alphabet": 49,
+      "incidences": [
+        50,
+        48,
+        2400
+      ],
+      "cuts": [
+        [
+          1,
+          24
+        ],
+        [
+          -1,
+          -25
+        ]
+      ],
+      "multipliers": [
+        1,
+        1
+      ],
+      "margin": 1
+    }
+  ]
+}

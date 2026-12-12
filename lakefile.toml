@@ -1,0 +1,16 @@
+name = "QuditQEC"
+version = "0.1.0"
+defaultTargets = ["QuditQEC", "Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "QuditQEC"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
