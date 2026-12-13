@@ -9,11 +9,15 @@ project:
     purity and fiber-parity obstruction for odd-characteristic quantum MDS codes (Bush parity
     bound), and 81 explicit non-existence theorems (74 positive-rate stabilizer exclusions
     ¬ IsQuditStabilizerCode q n k d covering degenerate codes, plus 7 zero-rate self-dual
-    exclusions ¬ TableCode q n 0 d) tightening 81 open upper bounds relative to Markus Grassl's
-    nonbinary QECC tables (codetables.de/QECC/, snapshot 2026-12-12, n <= 100): 1 over q = 3,
-    34 over q = 5, and 46 over q = 7. Six open intervals are completely closed against the
-    displayed lower bounds: [[11,5]]_3 = 3, [[27,21]]_5 = 3, [[28,20]]_5 = 4, [[29,19]]_5 = 5,
-    [[51,45]]_7 = 3, and [[52,44]]_7 = 4 (only the upper-bound exclusions are proved in Lean).
+    exclusions ¬ TableCode q n 0 d) tightening 81 open upper bounds relative to the historical
+    lower/old_upper values recorded in deliverable/qudit_qec_updates_v1.csv as transcribed from
+    Markus Grassl's nonbinary QECC tables (codetables.de/QECC/, snapshot 2026-12-12, n <= 100):
+    1 over q = 3, 34 over q = 5, and 46 over q = 7. Six open intervals are completely closed
+    against the CSV-transcribed lower bounds: [[11,5]]_3 = 3, [[27,21]]_5 = 3, [[28,20]]_5 = 4,
+    [[29,19]]_5 = 5, [[51,45]]_7 = 3, and [[52,44]]_7 = 4 (only the upper-bound exclusions are
+    proved in Lean; raw third-party HTML files from codetables.de are not redistributed in this
+    repository, and standalone verification treats the transcribed CSV bounds as historical
+    inputs).
   authors:
     - "Romain Kocupyr"
   license: "Apache-2.0"
@@ -74,9 +78,13 @@ scope:
     exclusions (¬ TableCode q n 0 d). Both IsQuditStabilizerCode and TableCode quantify over
     finite fields F : Type (Type 0); because every finite field of cardinality q is isomorphic
     to a finite field in Type 0, this covers all finite fields up to isomorphism. Only the
-    upper-bound non-existence theorems are proved in Lean; the 6 closed intervals rely on the
-    lower bounds displayed in the 2026-12-12 codetables.de/QECC snapshot. Improvements are
-    measured relative to that snapshot without claiming exhaustive bibliographic priority.
+    upper-bound non-existence theorems are proved in Lean; the 81 improvement counts and 6
+    closed intervals are measured relative to the historical lower/old_upper values recorded in
+    deliverable/qudit_qec_updates_v1.csv as transcribed from the 2026-12-12 codetables.de/QECC
+    snapshot (the four raw third-party HTML files are not redistributed in this Apache-2.0
+    repository; their query URLs and SHA-256 digests are recorded in README.md, and standalone
+    verification treats the transcribed CSV bounds as historical inputs), without claiming
+    exhaustive bibliographic priority.
     Zero sorry_count and empty axioms refer specifically to the checked proof modules
     (Solution.lean, QuditQEC.lean, QuditQEC/*.lean); Challenge.lean intentionally contains
     90 deliberate sorry placeholders as the Palomar audit surface.

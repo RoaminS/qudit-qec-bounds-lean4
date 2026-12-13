@@ -20,12 +20,12 @@
 \title[Formal Lean 4 Upper Bounds for Nonbinary Qudit Stabilizer Codes]{Formal Lean 4 Upper Bounds for Nonbinary Qudit Quantum Stabilizer Codes ($q \in \{3, 5, 7\}$, $n \le 100$) via Quantum Shadow and MDS Parity Obstructions}
 
 \author{Romain Kocupyr}
-\date{December 12, 2026}
+\date{December 12, 2026 (revised December 13, 2026)}
 
 \begin{document}
 
 \begin{abstract}
-We present a self-contained Lean~4 formalization (Lean~\texttt{v4.36.0}, Mathlib~\texttt{fc4f59e577feb1a4956671bc04ac18aaaf8cd842}) of the nonbinary quantum MacWilliams identity, Rains's nonbinary quantum shadow positivity for arbitrary finite fields $\mathbb{F}_q$ and unitary additive characters, automatic purity and fiber-parity obstructions for odd-characteristic quantum MDS stabilizer codes, and 81 explicit non-existence theorems (74 positive-rate stabilizer exclusions covering degenerate codes and 7 zero-rate self-dual exclusions). Relative to Markus Grassl's nonbinary QECC tables (\texttt{codetables.de/QECC/}, snapshot December 12, 2026, $n \le 100$), these formally certified bounds tighten 81 open upper bounds (1 over $q = 3$, 34 over $q = 5$, 46 over $q = 7$) and completely close six open intervals against the displayed lower bounds: $[[11,5]]_3 = 3$, $[[27,21]]_5 = 3$, $[[28,20]]_5 = 4$, $[[29,19]]_5 = 5$, $[[51,45]]_7 = 3$, and $[[52,44]]_7 = 4$ (with only the upper-bound exclusions proved in Lean). All 90 comparator declarations in \texttt{Solution.lean} verify with zero \texttt{sorry} and strictly standard axioms \texttt{\{propext, Classical.choice, Quot.sound\}}, outside the 90 deliberate challenge placeholders in \texttt{Challenge.lean}.
+We present a self-contained Lean~4 formalization (Lean~\texttt{v4.36.0}, Mathlib~\texttt{fc4f59e577feb1a4956671bc04ac18aaaf8cd842}) of the nonbinary quantum MacWilliams identity, Rains's nonbinary quantum shadow positivity for arbitrary finite fields $\mathbb{F}_q$ and unitary additive characters, automatic purity and fiber-parity obstructions for odd-characteristic quantum MDS stabilizer codes, and 81 explicit non-existence theorems (74 positive-rate stabilizer exclusions covering degenerate codes and 7 zero-rate self-dual exclusions). Relative to the historical \texttt{lower}/\texttt{old\_upper} values recorded in \texttt{deliverable/qudit\_qec\_updates\_v1.csv} as transcribed from Markus Grassl's nonbinary QECC tables (\texttt{codetables.de/QECC/}, snapshot December 12, 2026, $n \le 100$), these formally certified bounds tighten 81 open upper bounds (1 over $q = 3$, 34 over $q = 5$, 46 over $q = 7$) and completely close six open intervals against the CSV-transcribed lower bounds: $[[11,5]]_3 = 3$, $[[27,21]]_5 = 3$, $[[28,20]]_5 = 4$, $[[29,19]]_5 = 5$, $[[51,45]]_7 = 3$, and $[[52,44]]_7 = 4$ (with only the upper-bound exclusions proved in Lean; the four third-party HTML snapshot files are not redistributed in the repository, so standalone verification treats the transcribed CSV historical bounds as inputs). All 90 comparator declarations in \texttt{Solution.lean} verify with zero \texttt{sorry} and strictly standard axioms \texttt{\{propext, Classical.choice, Quot.sound\}}, outside the 90 deliberate challenge placeholders in \texttt{Challenge.lean}.
 \end{abstract}
 
 \maketitle
@@ -65,14 +65,14 @@ Let $n = 2t + k$.
 
 \section{Certified Tightening of 81 Cells and Closure of 6 Intervals}
 
-Across the 16,716 open cells ($n \le 100$) of Markus Grassl's nonbinary QECC tables for $q \in \{3, 4, 5, 7\}$ \cite{Grassl} (snapshot December 12, 2026), Theorem~\ref{thm:obstructions} certifies 81 strict upper-bound exclusions (69 via parity, 15 via negative shadow, with 3 overlaps; 74 at $k > 0$ and 7 at $k = 0$), closing six open intervals relative to the displayed lower bounds (Table~\ref{tab:closed}). All 81 cells are individually proved as comparator theorems \texttt{Qudit.cell\_q\_n\_k} in Lean~4. No lower-bound code existence claims or exhaustive bibliographic priority claims are made.
+Across the 16,716 open cells ($n \le 100$) recorded from the author's December 12, 2026 local snapshot of Markus Grassl's nonbinary QECC tables for $q \in \{3, 4, 5, 7\}$ \cite{Grassl}, Theorem~\ref{thm:obstructions} certifies 81 strict upper-bound exclusions (69 via parity, 15 via negative shadow, with 3 overlaps; 74 at $k > 0$ and 7 at $k = 0$) relative to the historical \texttt{lower}/\texttt{old\_upper} values transcribed in \texttt{deliverable/qudit\_qec\_updates\_v1.csv}, closing six open intervals against those CSV-transcribed lower bounds (Table~\ref{tab:closed}). All 81 cells are individually proved as comparator theorems \texttt{Qudit.cell\_q\_n\_k} in Lean~4. Because the four raw third-party HTML files from \texttt{codetables.de} are not redistributed in this Apache-2.0 repository (their exact query URLs, retrieval date, and SHA-256 digests are recorded in \texttt{README.md}), the standalone verifier treats the transcribed CSV bounds as historical inputs. No lower-bound code existence claims or exhaustive bibliographic priority claims are made.
 
 \begin{table}[ht]
 \centering
 \footnotesize
 \begin{tabular}{@{}rrrrrl@{}}
 \toprule
-$q$ & $n$ & $k$ & \texttt{codetables.de} (2026-12-12) & Exact $d$ & Obstruction certified in Lean \\
+$q$ & $n$ & $k$ & CSV (2026-12-12) & Exact $d$ & Obstruction certified in Lean \\
 \midrule
 3 & 11 & 5 & 3--4 & \textbf{3} & Parity ($n+1 = 3^2 + 3$, \texttt{Qudit.cell\_3\_11\_5}) \\
 5 & 27 & 21 & 3--4 & \textbf{3} & Parity ($n+1 = 5^2 + 3$, \texttt{Qudit.cell\_5\_27\_21}) \\
@@ -82,13 +82,13 @@ $q$ & $n$ & $k$ & \texttt{codetables.de} (2026-12-12) & Exact $d$ & Obstruction 
 7 & 52 & 44 & 4--5 & \textbf{4} & Parity ($n+1 = 7^2 + 4$, \texttt{Qudit.cell\_7\_52\_44}) \\
 \bottomrule
 \end{tabular}
-\caption{The six open nonbinary QECC intervals completely closed by our Lean~4 upper-bound exclusions combined with the lower bounds displayed in \texttt{codetables.de/QECC/} (snapshot 2026-12-12). Full list of 81 cells in \texttt{deliverable/qudit\_qec\_updates\_v1.csv}.}
+\caption{The six open nonbinary QECC intervals completely closed by our Lean~4 upper-bound exclusions combined with the historical lower bounds transcribed in \texttt{deliverable/qudit\_qec\_updates\_v1.csv} from the author's December 12, 2026 snapshot of \texttt{codetables.de/QECC/}.}
 \label{tab:closed}
 \end{table}
 
 \section{Formal Verification in Lean 4}
 
-The repository pins Lean~\texttt{v4.36.0} and Mathlib~\texttt{fc4f59e577feb1a4956671bc04ac18aaaf8cd842} using the full \texttt{module} system (\texttt{Challenge.lean} has 253 lines / 9.3~KiB with 90 deliberate \texttt{sorry} placeholders). Verification is reproduced via \texttt{lake exe cache get}, \texttt{lake build}, \texttt{lake comparator --config comparator.json}, and \texttt{python3 -B deliverable/check\_certificates\_v1.py} (checking all 81 parity/shadow certificates and rejecting 810/810 mutations). All 90 declarations in \texttt{Solution.lean} contain zero \texttt{sorry} and depend strictly on \texttt{\{propext, Classical.choice, Quot.sound\}}.
+The repository pins Lean~\texttt{v4.36.0} and Mathlib~\texttt{fc4f59e577feb1a4956671bc04ac18aaaf8cd842} using the full \texttt{module} system (\texttt{Challenge.lean} has 253 lines / 9.3~KiB with 90 deliberate \texttt{sorry} placeholders). Verification is reproduced via \texttt{lake exe cache get}, \texttt{lake build}, \texttt{lake comparator {-}{-}config comparator.json}, and \texttt{python3 -B deliverable/check\_certificates\_v1.py} (checking all 81 parity/shadow certificates and rejecting 810/810 mutations). All 90 declarations in \texttt{Solution.lean} contain zero \texttt{sorry} and depend strictly on \texttt{\{propext, Classical.choice, Quot.sound\}}.
 
 \begin{thebibliography}{3}
 \bibitem{RainsNonbinary}
